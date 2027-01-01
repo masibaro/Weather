@@ -168,7 +168,6 @@ details.set[open]>summary{margin-bottom:8px}
    <span class="help" id="status" style="margin:0;flex:1;min-width:130px">지역을 선택해 조회하세요.</span>
   </div>
   <div class="help">현위치 즐겨찾기는 저장 당시의 좌표로 고정됩니다.</div>
-  <label class="help"><input type="checkbox" id="gpsAddress" style="width:auto"> 현위치 주소 이름 확인 (선택, 약 100m 단위 좌표를 OpenStreetMap Nominatim에 전송)</label>
   <span class="help" id="gpsAddressStatus" role="status"></span>
   <div id="comparePanel" hidden></div>
  </section>
@@ -216,6 +215,9 @@ details.set[open]>summary{margin-bottom:8px}
     <button id="addLoc" type="button">지역 추가</button>
     <button id="cancelEdit" class="secondary" type="button" hidden>수정 취소</button>
    </div>
+   <div class="help">
+    <label><input type="checkbox" id="gpsAddress" style="width:auto"> 현위치 주소 이름 확인 (선택, 약 100m 단위 좌표를 OpenStreetMap Nominatim에 전송)</label>
+   </div>
   </details>
  </section>
 
@@ -234,7 +236,7 @@ details.set[open]>summary{margin-bottom:8px}
     <div class="krow"><b>📅 중기예보</b><input id="k_mid" type="password" placeholder="비우면 공통 키 사용" autocomplete="off"><div class="kst" id="ks_mid">대기 중</div></div>
     <div class="krow"><b>🌫️ 대기질·예보</b><input id="k_air" type="password" placeholder="비우면 공통 키 사용" autocomplete="off"><div class="kst" id="ks_air">대기 중</div></div>
    </div>
-   <p class="help">활용신청: <a href="https://www.data.go.kr/data/15084084/openapi.do" target="_blank" rel="noopener">단기예보</a> · <a href="https://www.data.go.kr/data/15059468/openapi.do" target="_blank" rel="noopener">중기예보</a> · <a href="https://www.data.go.kr/data/15073861/openapi.do" target="_blank" rel="noopener">에어코리아</a> · <a href="https://www.data.go.kr/data/15000415/openapi.do" target="_blank" rel="noopener">기상특보(선택)</a> (동일 키 사용)</p>
+   <p class="help">활용신청: <a href="https://www.data.go.kr/data/15084084/openapi.do" target="_blank" rel="noopener">단기예보</a> · <a href="https://www.data.go.kr/data/15059468/openapi.do" target="_blank" rel="noopener">중기예보</a> · <a href="https://www.data.go.kr/data/15073861/openapi.do" target="_blank" rel="noopener">에어코리아</a> · <a href="https://www.data.go.kr/data/15057682/openapi.do" target="_blank" rel="noopener">기상특보(선택)</a> (동일 키 사용)</p>
    <label style="display:inline-flex;align-items:center;gap:6px;margin-top:6px;font-size:12px;color:var(--txt2);cursor:pointer"><input type="checkbox" id="useWarnApi" style="width:auto"> 기상청 공식 기상특보 API 함께 조회 (별도 활용신청 완료 시 체크)</label>
    <div class="help" style="margin-top:10px"><b>파일 저장 · 설정 공유</b>: 공유 파일과 복사한 설정에는 인증키가 들어가지 않습니다. 키를 포함하는 개인 백업은 공유하지 마세요.</div>
    <div class="bar" style="margin-top:6px">
